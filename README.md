@@ -8,6 +8,7 @@ Bugsitter's source is private; this repository only holds release files (no code
 Homebrew (macOS and Linux):
 
 ```bash
+brew trust danielwanja/tap        # once: Homebrew 7 asks you to trust a tap
 brew install danielwanja/tap/bugsitter-cli
 ```
 
